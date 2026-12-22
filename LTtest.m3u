@@ -29,11 +29,11 @@ https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/dfGZxST/cchtv1.webp" tvg-id="22b8cd8d92ab071051b41b2c09a65736",HTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.imgur.com/Yc3cmAi.png",HTV2
-https://freem3u.xyz/api/live/play.m3u8?vid=191
+https://livecdn-vthcm-bp.vieon.vn/c0705cd9efaf4259abad0d8f82e1a02a/1798019401000/livetv/group-04/84e39f2158e950a0d63d783260f7ea75/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/8rWVRBf/cchtv3.webp" tvg-id="f73a137acaaf6d8b228e644912b812bb",HTV3
 https://livecdn-vthcm-bp.vieon.vn/d01886c9d0180eb1172ab235d71623d9/1798019340000/livetv/group-05/96f1e40fdc011502d396c2eb0c3d9627/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/cw0Jym1/cchtvkey.webp" tvg-id="6dcfc8a79c8341d5a4c5bf672928fba4",HTV4
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+https://livecdn-vthcm-bp.vieon.vn/cd4743be23b23ce91ed349fb9df2011f/1798019342000/livetv/group-05/91e13f38078114329b4b4d45f613924b/playlist.m3u8?c=a9
 #EXTINF:-1 group-title="HTV"tvg-logo="https://i.imgur.com/jeunb3Y.png",HTV5
 https://freem3u.xyz/api/live/play.m3u8?vid=151
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/bX1LD0H/cchtv7.webp" tvg-id="1b155d629006898bfada5abdad9adb45",HTV7
@@ -43,17 +43,17 @@ https://dethich.pw/htv9/index.m3u8
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/R6myMTc/cchtvthethao.webp" tvg-id="cecd99d151bcb92a3866024f08c07b9f",HTV Thể Thao
 https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8
 #EXTINF:-1 group-title="HTV" tvg-logo="https://i.ibb.co/Z1Dhx8X/cchtvccanhac.webp" tvg-id="4009e0a06b8eba5abf6be992510a7eac",HTVC Ca Nhạc
-https://freem3u.xyz/api/live/play.m3u8?vid=14
+https://livecdn-vthcm-bp.vieon.vn/eed15e448796ea29458ab59216dce666/1798019405000/livetv/group-04/b565c337b64d304f3f13f8848451e6ec/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/25yJ9rv/cchtvcdulich.webp" tvg-id="ef5e2ae9aacf989d46128376630a73d0",HTVC Du Lịch và Cuộc Sống
-https://freem3u.xyz/api/live/play.m3u8?vid=133
+https://livecdn-vthcm-bp.vieon.vn/15167af8f48a608b9508867f9af9a476/1798019346000/livetv/group-05/38c4313cc4259dc1319176800bf3ae4a/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/xgtfrnk/cchtvcgiadinh.webp" tvg-id="aef2a410c83827f38f23b43163e41c0d",HTVC Gia Đình
 https://freem3u.xyz/api/live/play.m3u8?vid=11
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/YB72fKd/cchtvcphim.webp" tvg-id="61894f47d320186ea79a37150dcf370d",HTVC Phim
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+https://livecdn-vthcm-bp.vieon.vn/b6f8da396e4bc92dac2d7a7d094543ac/1798019348000/livetv/group-04/59b0a6687f2273069f2dfb0fecb9e03d/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/d6ZbQc7/cchtvcphunu.webp" tvg-id="bfba9bb09043b9a567c4f8ef59bca7dc",HTVC Phụ Nữ
 https://freem3u.xyz/api/live/play.m3u8?vid=12
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/Z6Hf06M/cchtvcthuanviet.webp" tvg-id="58b9fe39a6a2666a07b921bdd83a2ba4",HTVC Thuần Việt
-https://freem3u.xyz/api/live/play.m3u8?vid=13
+https://livecdn-vthcm-bp.vieon.vn/7f2ffac306f40bbc2ea11cf800b19f16/1798019409000/livetv/group-04/c5ca04c91149a945c74c9f62c12d78c2/playlist.m3u8?c=a
 #EXTINF:-1 group-title="HTVC" tvg-logo="https://i.ibb.co/vhLGXcK/cchtvcplus.webp" tvg-id="fd51b6c6836ec943e7ad21f0036f879e",HTVC Plus
 https://freem3u.xyz/api/live/play.m3u8?vid=132
 
