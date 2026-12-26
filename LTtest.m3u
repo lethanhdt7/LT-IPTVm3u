@@ -66,7 +66,8 @@ https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="https://i.imgur.com/JWDsJxB.png",Vĩnh Long 4
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 group-title="Địa Phương"tvg-logo="http://static3.thvli.vn/assets/thumbnail/2025/08/28/gb1vfh5n_buttonchanels_thvl_2025_sua-1.png",Vĩnh Long 5
-https://dethich.pw/thvl5/index.m3u8
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl5&ext=.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://i.imgur.com/0fGI8cJ.png",Cần Thơ 1
 https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://i.imgur.com/0fGI8cJ.png",Cần Thơ 2
